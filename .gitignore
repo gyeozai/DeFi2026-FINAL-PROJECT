@@ -1,0 +1,36 @@
+# Course material, slides and planning notes
+course_slides/
+slides/
+DeFi_Final.md
+final_technical_guide.md
+
+# Copies of web pages that belong to others
+data/sources/
+
+# Made by run_all.sh: the overleaf/ folder as one file
+overleaf.zip
+
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mplcache.*/
+
+# Editor and agent settings
+.vscode/
+.idea/
+.claude/
+.cursor/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.DS_Store
+*.swp
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem

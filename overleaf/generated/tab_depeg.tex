@@ -1,0 +1,20 @@
+% Written by amm/tex.py from results/summary.json. Do not edit: ./run_all.sh overwrites it.
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & Uniswap & & \multicolumn{2}{c@{}}{Balancer} \\
+\cmidrule(l){4-5}
+ & v2 & Curve & 80/20 & 20/80 \\
+\midrule
+USDC, \% of units & 50 $\to$ 53 & 50 $\to$ 93 & 80 $\to$ 82 & 20 $\to$ 22 \\
+USDC, \% of value & 50 $\to$ 50 & 50 $\to$ 92 & 80 $\to$ 80 & 20 $\to$ 20 \\
+USDC after (M) & 5.32 & 9.41 & 8.20 & 2.21 \\
+USDT after (M) & 4.70 & 0.68 & 1.81 & 7.80 \\
+Pool price after & 0.8825 & 0.8826 & 0.8826 & 0.8824 \\
+Arbitrage profit (k USDT) & 18.3 & 441.4 & 11.6 & 11.9 \\
+\addlinespace
+If held (M USDT) & 9.400 & 9.400 & 9.040 & 9.760 \\
+LP position (M USDT) & 9.382 & 8.959 & 9.028 & 9.748 \\
+\textbf{LP against holding} & \textbf{$-$0.19\%} & \textbf{$-$4.70\%} & \textbf{$-$0.13\%} & \textbf{$-$0.12\%} \\
+\textbf{LP, total change} & \textbf{$-$6.18\%} & \textbf{$-$10.41\%} & \textbf{$-$9.72\%} & \textbf{$-$2.52\%} \\
+\bottomrule
+\end{tabular}%

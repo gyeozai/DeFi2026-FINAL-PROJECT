@@ -1,0 +1,23 @@
+group,check,expected,got,tolerance,unit,source,ok
+Contracts,"Curve 3pool, integer port: exact matches",96,96.0,0,quotes,,True
+Contracts,"Curve 3pool, closed form: largest gap over 96 quotes",0,6.977672994956663e-09,1e-06,,,True
+Contracts,Uniswap v2 router: largest gap over 60 quotes,0,1.4750168642052586e-08,1e-06,,,True
+Contracts,Balancer 80/20: largest gap over 60 quotes,0,4.041320389447378e-09,1e-06,,,True
+Contracts,"Curve USDC/USDT pool, closed form: largest gap over 10 quotes",0,1.640000617531001e-07,1e-06,,,True
+Contracts,"Integer port, A() = 200: slippage of the 5% sale",5.022322992458417,5.022323000000162,1e-06,bps,,True
+Contracts,3pool's lowest USDT share (Galaxy: 1.39%),1.39,1.3935490196449882,0.01,%,galaxy,True
+Limits,A = 0 and w = 1/2 reproduce Uniswap v2,0,1.6514837275494187e-09,1e-07,,identity,True
+Published,"v2, 5x price move: loss against holding",-25.5,-25.46440075000701,0.05,%,uniswapdocs,True
+Published,Balancer 80/20 example: loss against holding,-2.160894,-2.1608941870968623,1e-06,%,balancerdocs,True
+Published,Slides W11-1 p.282: USDC for 1 ETH,1813.22,1813.2217877602982,0.005,USDC,W11-1,True
+Published,Slides W11-1 p.282: k after the swap,200054.56,200054.5603346367,0.005,,W11-1,True
+Published,Slides W11-1 p.292: ETH after arbitrage,19.07,19.069251784911845,0.005,ETH,W11-1,True
+Published,Slides W11-1 p.292: DAI after arbitrage,10488.09,10488.088481701516,0.005,DAI,W11-1,True
+Published,Slides W13 p.60: received for 100M UST,75,75.0,1e-09,M,W13,True
+Published,Slides W13 p.60: price move,-43.75,-43.75,1e-09,%,W13,True
+Published,"Slides W8-3 p.170: out for 18,000 WETH",36.0,36.963646029620925,1.0,K USD,W8-3,True
+Bounds,"v2 and Curve losses inside [1 - sqrt(p), 1 - p]",0,0.0,1e-09,,lixu,True
+Bounds,Gap to 1 - p at A = 100 (paper says under $0.02),0.024,0.023780922109626346,0.0005,USD,lixu,True
+Accounting,Zero-fee swaps stay on the curve,0,8.881784197001252e-16,1e-09,,,True
+Accounting,"Arbitrage profit = LP loss against holding, any fee",0,1.5133991837501526e-16,1e-12,,,True
+Accounting,Seller's bill + LP's bill = sold x (1 - p),0,2.3283064365386962e-17,1e-12,,,True

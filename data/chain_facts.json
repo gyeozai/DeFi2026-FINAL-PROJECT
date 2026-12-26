@@ -1,0 +1,56 @@
+[
+ {
+  "block": 10830000,
+  "time_utc": "2020-09-09T21:31:51Z",
+  "threepool_A": 100,
+  "threepool_fee": 0.0004,
+  "threepool_admin_share": 0.0,
+  "threepool_virtual_price": 1.0000052860665094,
+  "v2_sqrt_k_per_lp": 1.0818178171790127
+ },
+ {
+  "block": 13580000,
+  "time_utc": "2021-11-09T04:07:20Z",
+  "threepool_A": 2000,
+  "threepool_fee": 0.0003,
+  "threepool_admin_share": 0.5,
+  "threepool_virtual_price": 1.0194583218861195,
+  "v2_sqrt_k_per_lp": 1.2015352488701598
+ },
+ {
+  "block": 14355747,
+  "time_utc": "2022-03-09T23:59:44Z",
+  "threepool_A": 5000,
+  "threepool_fee": 0.0003,
+  "threepool_admin_share": 0.5,
+  "threepool_virtual_price": 1.020468412565571,
+  "v2_sqrt_k_per_lp": 1.216713908529601
+ },
+ {
+  "block": 16794061,
+  "time_utc": "2023-03-09T23:59:59Z",
+  "threepool_A": 2000,
+  "threepool_fee": 0.0001,
+  "threepool_admin_share": 0.5,
+  "threepool_virtual_price": 1.02400007869987,
+  "v2_sqrt_k_per_lp": 1.2571825227748499
+ },
+ {
+  "block": 16829609,
+  "time_utc": "2023-03-14T23:59:59Z",
+  "threepool_A": 2000,
+  "threepool_fee": 0.0001,
+  "threepool_admin_share": 0.5,
+  "threepool_virtual_price": 1.0251913410414792,
+  "v2_sqrt_k_per_lp": 1.2680370319972072
+ },
+ {
+  "block": 26692120,
+  "time_utc": "2026-12-23T09:12:35Z",
+  "threepool_A": 4000,
+  "threepool_fee": 0.00015,
+  "threepool_admin_share": 1.0,
+  "threepool_virtual_price": 1.0398237175452814,
+  "v2_sqrt_k_per_lp": 1.354944623681392
+ }
+]
