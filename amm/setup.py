@@ -9,7 +9,7 @@ import yaml
 from .pools import StableSwap, UniswapV2, Weighted
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-DATA, RESULTS, OVERLEAF = ROOT / "data", ROOT / "results", ROOT / "overleaf"
+DATA, RESULTS = ROOT / "data", ROOT / "results"
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text())
 
 P0, TVL = CFG["price_0"], CFG["tvl"]

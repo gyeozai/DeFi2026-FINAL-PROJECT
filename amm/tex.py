@@ -1,14 +1,14 @@
-"""Turn results/summary.json into LaTeX: generated/numbers.tex and the data tables.
+"""Turn results/summary.json into LaTeX: every number that the report quotes, and its data tables.
 
-The text of the report never contains a typed result. It says \\val{key} and the value comes
-from here, so rerunning the project updates every number at once.
+The report's source never contains a typed result. It says \\val{key} and the value comes from
+numbers.tex, so rerunning the project updates every number at once.
 """
 import datetime as dt
 import json
 
-from .setup import CFG, DEPEG, FEE, LARGE, NAMES, OVERLEAF, RESULTS, SMALL, TVL, make
+from .setup import CFG, DEPEG, FEE, LARGE, NAMES, RESULTS, SMALL, TVL, make
 
-OUT = OVERLEAF / "generated"
+OUT = RESULTS / "tables"
 
 
 def num(v, digits=0):

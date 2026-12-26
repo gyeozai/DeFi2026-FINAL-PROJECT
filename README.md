@@ -27,11 +27,12 @@ Code and data for the report, [R15922176_report.pdf](R15922176_report.pdf).
 │   ├── validation.py       Bonus 4: checks against contracts and published examples
 │   ├── sensitivity.py      Bonus 4: changed assumptions
 │   ├── figures.py          draws the figures
-│   └── tex.py              writes the numbers and tables for LaTeX
+│   └── tex.py              writes the numbers and tables as LaTeX
 ├── data/                   Kraken prices and Ethereum pool states, with their download scripts
 ├── results/                output of each experiment, named after its file in amm/
-├── overleaf/               LaTeX source of the report, with its generated tables and figures
-└── tests/                  checks of the models and of the report
+│   ├── figures/            the report's figures
+│   └── tables/             the report's numbers and tables, as LaTeX
+└── tests/                  checks of the models
 ```
 
 ## Reproduce
@@ -47,4 +48,4 @@ pip install -r requirements.txt
 ./run_all.sh
 ```
 
-The run takes under a minute and needs no network connection. To build the PDF, upload `overleaf.zip`, which the run creates, to [Overleaf](https://www.overleaf.com) and compile it with pdfLaTeX.
+The run takes under a minute and needs no network connection.

@@ -15,7 +15,7 @@ from matplotlib.offsetbox import AnnotationBbox, DrawingArea, HPacker, TextArea
 from matplotlib.patches import Rectangle
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
 
-from .setup import CFG, DEPEG, LARGE, NAMES, OVERLEAF, RESULTS, SMALL, load_csv, make
+from .setup import CFG, DEPEG, LARGE, NAMES, RESULTS, SMALL, load_csv, make
 
 INK, SOFT, GRID, HOLD = "#191919", "#666666", "#e4e4e4", "#c4c4c4"
 COLOR = {"v2": "#f47230", "curve": "#257de0", "bal80": "#00b894", "bal20": "#7ad9c4"}  # the mirror is a lighter step of 80/20
@@ -91,7 +91,7 @@ def legend(fig, names):
 
 def finish(fig, name):
     """Save without dates or program versions, so that a rerun gives the same file."""
-    path = OVERLEAF / "figures" / f"{name}.pdf"
+    path = RESULTS / "figures" / f"{name}.pdf"
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, metadata={"CreationDate": None, "Producer": None, "Creator": None})
     plt.close(fig)

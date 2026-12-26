@@ -1,5 +1,5 @@
-# Every parameter of the study with its source. [keys] are entries in overleaf/references.bib;
-# "slides" are the course slides by file and page, entry [slides], which are not in this repository.
+# Every parameter of the study with its source. [n] is reference n in the report; "slides" are
+# the course slides, reference 1, by file and page.
 
 pair:
   risky: USDC              # coin 0, the one that depegs: 2023 event on slides W13 p.73
@@ -9,7 +9,7 @@ tvl: 10.0e+6               # pool value in USDT; all three curves scale linearly
 
 pools:                     # order fixes table and legend order
   v2:    {label: "Uniswap v2"}
-  curve: {label: "Curve", A: 100}               # whitepaper units [stableswap, p.3]; A() on a 2-coin contract would read 200
+  curve: {label: "Curve", A: 100}               # whitepaper units [4, p.3]; A() on a 2-coin contract would read 200
   bal80: {label: "Balancer 80/20", weight: 0.80}   # weight of USDC; 80/20 is the assignment's example
   bal20: {label: "Balancer 20/80", weight: 0.20}   # mirror: LPs cannot know which coin will fail
 
@@ -17,13 +17,13 @@ trades:                    # sales of USDC, as shares of TVL
   small: 0.001             # 10,000 USDC
   large: 0.05              # 500,000 USDC
   sweep: [1.0e-4, 0.30]
-balancer_max_in: 0.30      # largest swap by input, share of the input balance [balancerv3code]
+balancer_max_in: 0.30      # largest swap by input, share of the input balance [9]
 
 fee:
-  common: 0.003            # all pools, all kept by LPs; Uniswap v2 hard-codes 0.30% [univ2code]
+  common: 0.003            # all pools, all kept by LPs; Uniswap v2 hard-codes 0.30% [3]
   typical:                 # trader pays / share kept by LPs
-    v2:    [0.003, 0.83333333]   # 0.25% to LPs since December 2025 [unification; slides W11-1 p.285]
-    curve: [0.0004, 0.5]         # slides W11-1 p.300; half to LPs [curvecode]
+    v2:    [0.003, 0.83333333]   # 0.25% to LPs since December 2025 [15; slides W11-1 p.285]
+    curve: [0.0004, 0.5]         # slides W11-1 p.300; half to LPs [6]
     bal80: [0.003, 1.0]          # assumption: pool creators choose the fee
     bal20: [0.003, 1.0]
 
@@ -33,6 +33,6 @@ depeg:
 
 sensitivity:
   A: [10, 30, 100, 300, 1000, 10000]          # 20 to 20,000 in 2-coin contract units
-  weight: [0.60, 0.70, 0.80, 0.90, 0.95]      # contract minimum is 1% [balancerv3code]
+  weight: [0.60, 0.70, 0.80, 0.90, 0.95]      # contract minimum is 1% [9]
   price: [0.99, 0.95, 0.88, 0.70, 0.50]
   steps: [1, 10, 200]                         # number of equal price steps from 1.00 to 0.88

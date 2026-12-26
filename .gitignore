@@ -7,7 +7,8 @@ final_technical_guide.md
 # Copies of web pages that belong to others
 data/sources/
 
-# Made by run_all.sh: the overleaf/ folder as one file
+# LaTeX source of the report
+overleaf/
 overleaf.zip
 
 # Environments and caches
