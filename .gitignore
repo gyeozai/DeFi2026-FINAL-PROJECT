@@ -28,6 +28,7 @@ CLAUDE.md
 CLAUDE.local.md
 AGENTS.md
 .DS_Store
+*:Zone.Identifier
 *.swp
 
 # Secrets

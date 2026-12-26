@@ -13,6 +13,7 @@ Code and data for the report, [R15922176_report.pdf](R15922176_report.pdf).
 
 ```
 ├── R15922176_report.pdf    the report
+├── DeFi_Final.pdf          the assignment, in Chinese; this project is Topic A
 ├── run_all.sh              the one command that reproduces all results
 ├── requirements.txt        Python packages, pinned
 ├── config.yaml             every parameter, with its source
