@@ -13,7 +13,7 @@ Code and data for the report, [R15922176_report.pdf](R15922176_report.pdf).
 
 ```
 ├── R15922176_report.pdf    the report
-├── run_all.sh              the one command that reproduces everything
+├── run_all.sh              the one command that reproduces all results
 ├── requirements.txt        Python packages, pinned
 ├── config.yaml             every parameter, with its source
 ├── amm/                    the code
@@ -26,12 +26,11 @@ Code and data for the report, [R15922176_report.pdf](R15922176_report.pdf).
 │   ├── march2023.py        Bonus 3: the real depeg of March 2023
 │   ├── validation.py       Bonus 4: checks against contracts and published examples
 │   ├── sensitivity.py      Bonus 4: changed assumptions
-│   ├── figures.py          draws the figures
-│   └── tex.py              writes the numbers and tables as LaTeX
+│   └── figures.py          draws the figures
 ├── data/                   Kraken prices and Ethereum pool states, with their download scripts
 ├── results/                output of each experiment, named after its file in amm/
-│   ├── figures/            the report's figures
-│   └── tables/             the report's numbers and tables, as LaTeX
+│   ├── summary.json        the numbers behind the report's text and tables
+│   └── figures/            the report's figures
 └── tests/                  checks of the models
 ```
 

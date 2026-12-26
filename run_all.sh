@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Test the models, then rebuild every number, table and figure of the report. Needs no network.
+# Test the models, then rerun every experiment and redraw every figure of the report. Needs no network.
 # Uses the active Python environment; set PYTHON to use another interpreter.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -10,4 +10,4 @@ export MPLCONFIGDIR
 trap 'rm -rf "$MPLCONFIGDIR"' EXIT
 
 "$python" -m pytest -q -p no:cacheprovider tests  # formulas, contracts, arbitrage
-"$python" -m amm                                  # experiments, figures, tables
+"$python" -m amm                                  # experiments, figures

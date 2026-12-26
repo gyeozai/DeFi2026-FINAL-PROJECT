@@ -7,7 +7,7 @@ pair:
 price_0: 1.0               # reference price, USDT per USDC
 tvl: 10.0e+6               # pool value in USDT; all three curves scale linearly, so only size/TVL matters
 
-pools:                     # order fixes table and legend order
+pools:                     # this order is used in the results and the legends
   v2:    {label: "Uniswap v2"}
   curve: {label: "Curve", A: 100}               # whitepaper units [4, p.3]; A() on a 2-coin contract would read 200
   bal80: {label: "Balancer 80/20", weight: 0.80}   # weight of USDC; 80/20 is the assignment's example
